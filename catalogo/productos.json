@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-30T22:43:14.278Z",
+  "capturedAt": "2026-12-30T22:46:12.035Z",
   "products": [
     {
       "code": "FAB-00001",
@@ -378,8 +378,8 @@
       "line": "gym",
       "category": "Piernas y glúteos",
       "description": "Equipo Hip Thrust para entrenamiento de puente de glúteos.",
-      "price": 180000,
-      "regularPrice": 200000,
+      "price": 185000,
+      "regularPrice": 210000,
       "currency": "ARS",
       "available": false,
       "image": "/img/catalogo/0cb777bf1f2cf023.webp",
