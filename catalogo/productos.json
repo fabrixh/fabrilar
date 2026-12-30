@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14T04:24:57.324Z",
+  "capturedAt": "2026-12-30T22:40:28.166Z",
   "products": [
     {
       "code": "FAB-00001",
@@ -361,8 +361,8 @@
       "line": "gym",
       "category": "Accesorios de entrenamiento",
       "description": "Brazos con rulemán para equipamiento de entrenamiento.",
-      "price": 320000,
-      "regularPrice": 380000,
+      "price": 360000,
+      "regularPrice": 430000,
       "currency": "ARS",
       "available": false,
       "image": "/img/catalogo/d4430f40d18b1a9a.webp",
